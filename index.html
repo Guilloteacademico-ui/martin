@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <!-- iPhone 16 Pro Max: 440×956 CSS px, DPR 3, Dynamic Island top=62pt -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="CEDEAR" />
+    <link rel="apple-touch-icon" href="./icon-192.png" />
+    <link rel="apple-touch-startup-image" href="./icon-512.png" />
+    <link rel="manifest" href="./manifest.json" />
+    <title>CEDEAR Tracker</title>
+    <style>
+      *, *::before, *::after { box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: #F2F2F7;
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+        /* Deshabilitar overscroll bounce en iOS */
+        overscroll-behavior: none;
+        -webkit-overflow-scrolling: touch;
+      }
+      #root {
+        min-height: 100dvh;        /* dynamic viewport height — clave en Safari iOS */
+        isolation: isolate;
+      }
+      /* Touch feedback nativo */
+      button:active { transform: scale(0.97); }
+      /* Focus ring para accesibilidad */
+      input:focus {
+        border-color: #007AFF !important;
+        outline: none;
+        box-shadow: 0 0 0 3px rgba(0,122,255,0.18);
+      }
+      /* Scrollbar oculta en mobile */
+      ::-webkit-scrollbar { display: none; }
+      /* Prevenir selección de texto en botones */
+      button { -webkit-touch-callout: none; user-select: none; }
+    </style>
+    <script type="module" crossorigin src="./assets/index-BjCpBeYG.js"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
